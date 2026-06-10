@@ -1,0 +1,8 @@
+# Describe aquí las reglas de negocio, flujos, glosario y contexto
+# específico de tu empresa que quieras que el modelo considere
+# al generar los casos de prueba.
+#
+# Ejemplo:
+# - La plataforma usa roles: Admin, Docente, Estudiante
+# - Los cursos tienen estados: Borrador, Publicado, Archivado
+# - Las evaluaciones pueden ser: sumativas, formativas, diagnósticas
